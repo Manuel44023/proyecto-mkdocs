@@ -1,17 +1,19 @@
-# Welcome to MkDocs
+# Bienvenido a mi web personal
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Hola, soy **Manuel Gómez**, estudiante de informática.
+Esta web ha sido creada usando **MkDocs** y publicada con **GitHub Pages**.
 
-## Commands
+## Sobre mí
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+Me interesa el desarrollo de software, los sistemas informáticos y la tecnología web.
 
-## Project layout
+## Tecnologías que estoy aprendiendo
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- HTML y CSS
+- Git y GitHub
+- Python
+- MkDocs
+
+```python
+print("Hola mundo desde MkDocs")
+

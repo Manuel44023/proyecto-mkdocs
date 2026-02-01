@@ -1,6 +1,12 @@
-site_name: Proyecto de Pepe Gómez
-site_url: https://Manuel44023.github.io/proyecto-mkdocs/
+site_name: Proyecto de Manuel Gómez
+site_url: https://manuel44023.github.io/proyecto-mkdocs/
 
 theme:
   name: material
+
+nav:
+  - Inicio: index.md
+  - Formación y experiencia: formacion.md
+  - Proyectos: proyectos.md
+  - Contacto: contacto.md
 
