@@ -1,0 +1,6 @@
+site_name: Proyecto de Pepe Gómez
+site_url: https://Manuel44023.github.io/proyecto-mkdocs/
+
+theme:
+  name: material
+
